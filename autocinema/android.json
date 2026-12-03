@@ -1,12 +1,12 @@
 {
-  "versionCode": 28,
-  "version": "1.27",
+  "versionCode": 29,
+  "version": "1.28",
   "major": true,
   "notes": [
-    "Kumanda'ya Geri ve Menü eklendi, yeni görünüm",
-    "Ana ekran widget'ları: tam kumanda (Touchpad ve Klavye) ve küçük kumanda",
-    "Yeni sürüm uyarısı artık güvenilir, araçta da haber verilir",
-    "Hatalar giderildi"
+    "Mavi (haritalı) uygulama yeni Android Auto'da yeniden açılıyor",
+    "Kanal açılamasa da direksiyon tuşlarıyla kanal değiştirilebiliyor",
+    "Sorun bildir: Kurulum'dan tek dokunuşla; araçta üst üste sorun olursa kendiliğinden de gönderilebilir (kapatılabilir)",
+    "Güncelleme kontrolü düzeltildi: Kurulum'da son kontrol sonucu ve \"Şimdi kontrol et\""
   ],
   "reportUrl": "https://script.google.com/macros/s/AKfycbwRvDaPTN4IMyLopgYv46x5RmXXLoNZjDLO55VCyrpAlROdldHipvApK1z0HEoTlsyScw/exec"
 }
