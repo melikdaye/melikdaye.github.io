@@ -1,12 +1,11 @@
 {
-  "versionCode": 29,
-  "version": "1.28",
+  "versionCode": 30,
+  "version": "1.29",
   "major": true,
   "notes": [
-    "Mavi (haritalı) uygulama yeni Android Auto'da yeniden açılıyor",
-    "Kanal açılamasa da direksiyon tuşlarıyla kanal değiştirilebiliyor",
-    "Sorun bildir: Kurulum'dan tek dokunuşla; araçta üst üste sorun olursa kendiliğinden de gönderilebilir (kapatılabilir)",
-    "Güncelleme kontrolü düzeltildi: Kurulum'da son kontrol sonucu ve \"Şimdi kontrol et\""
+    "Menüde de telefondan gezin: araç menüdeyken kumandada kısayollar, kanallar ve videolar listelenir; dokununca araçta açılır",
+    "Kumanda: Geri, Menü ve Klavye en üstte; touchpad daha büyük",
+    "Mavi uygulamadaki sol üst kutunun yazısı seçilebilir (ad / boşluk / nokta); Kurulum'dan küçültebilirsin"
   ],
   "reportUrl": "https://script.google.com/macros/s/AKfycbwRvDaPTN4IMyLopgYv46x5RmXXLoNZjDLO55VCyrpAlROdldHipvApK1z0HEoTlsyScw/exec"
 }
